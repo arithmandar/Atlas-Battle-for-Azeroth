@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120105, 120107
 ## Title: Atlas Battle for Azeroth
 ## Notes: Battle for Azeroth instance maps for Atlas
 ## Title-deDE: Atlas Schlacht um Azeroth
